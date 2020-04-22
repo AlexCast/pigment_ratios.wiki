@@ -16,7 +16,7 @@ Chl_c2 | Chl _c_<sub>2</sub> | Chlorophyll _c_<sub>2</sub>
 Chl_c3 | Chl _c_<sub>3</sub> | Chlorophyll _c_<sub>3</sub>
 MVChl_c3 | MVChl _c_<sub>3</sub> | Monovinyl Chlorophyll _c_<sub>3</sub>
 MgDVP | MgDVP | Magnesium 2,4-divinylpheoporphyrin _a_<sub>5</sub> monomethyl ester
-TChl_c | TChl _c_ | Total Chlorophyll _c_ (Chl _c_<sub>1</sub> + Chl _c_<sub>2</sub> + Chl _c_<sub>3</sub> + MgDVP)
+TChl_c | TChl _c_ | Total Chlorophyll _c_ (Chl _c_<sub>1</sub> + Chl _c_<sub>2</sub> + Chl _c_<sub>3</sub> + MVChl _c_<sub>3</sub> + MgDVP)
 Chl_d | Chlorophyll _d_ | Chlorophyll _d_
 
 ## Carotenes:
