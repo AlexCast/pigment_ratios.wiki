@@ -22,32 +22,31 @@ To make the database more specific, a small set of ecological metadata is potent
 The citation to the source of data. If unpublished, the format is "LastName, unpublished". The full references are provided in a separate file. For unpublished data, it includes the contact and research institute of the  contributor. It is obligatory parameter. 
 
 ### Taxonomic Group
-Taxonomic group broadly associated with Class rank. For some groups this will be Division rank. Those groups for the primary phylogenetic identity to define pigment groups. It is obligatory parameter. Accepted values are ([Jeffrey et al., 2011](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton)): 
-* Bolidophytes
-* Chlorarachniophytes
-* Chlorophytes
-* Chrysophytes
-* Cryptomonads
-* Cyanobacteria
-* Diatoms
-* Dictyophytes
-* Dinoflagellates
-* Euglenophytes
-* Eustigmatophytes
-* Glaucocystophytes
-* Mesostigmatophytes
-* Pavlovophytes
-* Pelagophytes
-* Phaeothamniophytes
-* Pinguiophytes
-* Prasinophytes
-* Prymnesiophytes
-* Raphidophytes
-* Rhodophyta
-* Silicoflagellates
-* Synurophytes
-* Trebouxiophytes
-* Xanthophytes
+Taxonomic group broadly associated with Class rank. For some groups this will be Division rank. Those groups for the primary phylogenetic identity to define pigment groups (shown in parenthesis). It is obligatory parameter. Accepted values are ([Jeffrey et al., 2011](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton)): 
+* Bolidophytes (BOLIDO-1);
+* Chlorarachniophytes (CHLORARACH_1);
+* Chlorophytes (CHLORO_1);
+* Chrysophytes (CRYSO_1);
+* Cryptomonads (CRYPTO_1);
+* Cyanobacteria ()
+* Diatoms (DIATO_1, DIATO_2, DIATO_3);
+* Dictyophytes (DICTYO_1);
+* Dinoflagellates (DINO_1, DINO_2, DINO_3, DINO_4, DINO_5);
+* Euglenophytes (EUGLENO_1);
+* Eustigmatophytes (EUSTIG_1);
+* Glaucocystophytes (GLAUCO_1);
+* Mesostigmatophytes (MESOSTIG_1)
+* Pavlovophytes (HAPTO_12);
+* Pelagophytes (PELAGO_1);
+* Phaeothamniophytes (PHAEOTHAM_1);
+* Pinguiophytes (PINGUIO_1);
+* Prasinophytes (PRASINO_1, PRASINO_2, PRASINO_3);
+* Prymnesiophytes (HAPTO_3, HAPTO_45, HAPTO_6, HAPTO_7, HAPTO_8);
+* Raphidophytes (RAPHIDO_1);
+* Rhodophyta (RHODO_1);
+* Synurophytes (SYNURO_1);
+* Trebouxiophytes (TREBOUXIO_1);
+* Xanthophytes (XANTHO_1);
 
 ### Genus
 The Genus of the currently accepted species name. It is an optional field and if not validated will contain `NA`.
@@ -80,7 +79,7 @@ Irradiance intensity during cultivation. Three levels are used:
 * High light (HL): > 130 µmol quanta m<sup>-2</sup> s<sup>-1</sup>.
 
 ### Pigment group
-The pigment group that the organism represent. This classification follows the descriptions of [Jeffrey et al., (2011)](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton). For most groups listed in "Taxonomic Group", there is only one pigment group. Below are listed the diagnostic pigment presence / absence for the taxonomic groups with more than one pigment group. Note that in the case of Haptophytes, the diversity of pigment groups identified in [Zapata et al. (2004)](http://www.int-res.com/abstracts/meps/v270/p83-102/) (reproduced in [Jeffrey et al., 2011](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton)) had to be reduced due to consolidation rules (which defines [pigments included in the database](https://github.com/AlexCast/pigment_ratios/wiki/PIgment-list)). Based on the pigment ratios for those Haptophyte pigment groups as described in [Zapata et al. (2004)](http://www.int-res.com/abstracts/meps/v270/p83-102/), the merge results only in loss of resolution, not an artificial increase in variance of pigment ratios. If it is not possible to classify which variant, classification is "NAME_X", e.g., HAPTO_X. Abbreviations are listed in the [pigment list](https://github.com/AlexCast/pigment_ratios/wiki/PIgment-list).
+The pigment group that the organism represent. This classification follows the descriptions of [Jeffrey et al., (2011)](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton) which is simplified in [Higgins et al (2011)](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton) considering application in chemical taxonomy. For most groups listed in "Taxonomic Group", there is only one pigment group. Below are listed the diagnostic pigment presence / absence for the taxonomic groups with more than one pigment group. Note that in the case of Haptophytes, the diversity of pigment groups identified in [Zapata et al. (2004)](http://www.int-res.com/abstracts/meps/v270/p83-102/) (reproduced in [Jeffrey et al., 2011](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton)) had to be reduced due to consolidation rules (which defines [pigments included in the database](https://github.com/AlexCast/pigment_ratios/wiki/PIgment-list)). Based on the pigment ratios for those Haptophyte pigment groups as described in [Zapata et al. (2004)](http://www.int-res.com/abstracts/meps/v270/p83-102/), the merge results only in loss of resolution, not an artificial increase in variance of pigment ratios. If it is not possible to classify which variant, classification is "NAME_X", e.g., HAPTO_X. Abbreviations are listed in the [pigment list](https://github.com/AlexCast/pigment_ratios/wiki/PIgment-list).
 
 Diatoms:
 * DIATO_1: Presence of Chl _c_<sub>1</sub> and presence of Chl _c_<sub>2</sub>;
@@ -97,8 +96,8 @@ Dinoflagellates:
 Haptophytes (HAPTO_1 merged with HAPTO_2 and HAPTO_4 merged with HAPTO_5 due to consolidation rules):
 * HAPTO_12: Of Chl _c_s, only present Chl _c_<sub>1</sub>, Chl _c_<sub>2</sub> and MgDVP;
 * HAPTO_3: HAPTO_12 + Chl _c_<sub>2</sub>-MGDG;
-* HAPTO_45: HAPTO_3 + Chl _c_<sub>3</sub>. 
-* HAPTO_5: Presence of Chl _c_<sub>3</sub>,
-* HAPTO_6: Presence of Chl _c_<sub>3</sub>, absence of Chl _c_<sub>1</sub>
-* HAPTO_7: Presence of Chl _c_<sub>3</sub>, absence of Chl _c_<sub>1</sub>
-* HAPTO_8: Presence of Chl _c_<sub>3</sub>, absence of Chl _c_<sub>1</sub>
+* HAPTO_45: HAPTO_3 + Chl _c_<sub>3</sub>;
+* HAPTO_6: Presence of MVChl _c_<sub>3</sub>;
+* HAPTO_7: DECIDE IF MERGE WHEN ADDING ZAPATA ET AL 2004
+* HAPTO_8: DECIDE IF MERGE WHEN ADDING ZAPATA ET AL 2004
+
