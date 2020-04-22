@@ -22,7 +22,7 @@ To make the database more specific, a small set of ecological metadata is potent
 The citation to the source of data. If unpublished, the format is "LastName, unpublished". The full references are provided in a separate file. For unpublished data, it includes the contact and research institute of the  contributor. It is obligatory parameter. 
 
 ### Taxonomic Group
-Taxonomic group broadly associated with Class rank. For some groups this will be Division rank. Those groups for the primary phylogenetic identity to define pigment groups. It is obligatory parameter. Accepted values are: 
+Taxonomic group broadly associated with Class rank. For some groups this will be Division rank. Those groups for the primary phylogenetic identity to define pigment groups. It is obligatory parameter. Accepted values are ([Jeffrey et al., 2011](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton)): 
 * Bolidophytes
 * Chlorarachniophytes
 * Chlorophytes
@@ -79,3 +79,26 @@ Irradiance intensity during cultivation. Three levels are used:
 * Medium light (ML): ~90 µmol quanta m<sup>-2</sup> s<sup>-1</sup>;
 * High light (HL): > 130 µmol quanta m<sup>-2</sup> s<sup>-1</sup>.
 
+### Pigment group
+The pigment group that the organism represent. This classification follows the descriptions of [Jeffrey et al., (2011)](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton). For most groups listed in "Taxonomic Group", there is only one pigment group. Below are listed the diagnostic pigment presence / absence for the taxonomic groups with more than one pigment group. Note that in the case of Haptophytes, the diversity of pigment groups identified in [Zapata et al. (2004)](http://www.int-res.com/abstracts/meps/v270/p83-102/) (reproduced in [Jeffrey et al., 2011](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton)) had to be reduced due to consolidation rules (which defines [pigments included in the database](https://github.com/AlexCast/pigment_ratios/wiki/PIgment-list)). Based on the pigment ratios for those Haptophyte pigment groups as described in [Zapata et al. (2004)](http://www.int-res.com/abstracts/meps/v270/p83-102/), the merge results only in loss of resolution, not an artificial increase in variance of pigment ratios. If it is not possible to classify which variant, classification is "NAME_X", e.g., HAPTO_X. Abbreviations are listed in the [pigment list](https://github.com/AlexCast/pigment_ratios/wiki/PIgment-list).
+
+Diatoms:
+* DIATO_1: Presence of Chl _c_<sub>1</sub> and presence of Chl _c_<sub>2</sub>;
+* DIATO_2: Absence of Chl _c_<sub>1</sub> and presence of Chl _c_<sub>3</sub>;
+* DIATO_3: Presence of Chl _c_<sub>1</sub>, Chl _c_<sub>2</sub> and Chl _c_<sub>3</sub>;
+
+Dinoflagellates:
+* DINO_1: Presence of Perid;
+* DINO_2: Absence of Perid, presence of Chl _c_<sub>3</sub> and Fuco;
+* DINO_3: Absence of Perid, presence of Chl _c_<sub>1</sub> and Fuco;
+* DINO_4: Absence of Perid, presence of Allo;
+* DINO_5: Absence of Perid and Chl _c_<sub>2</sub>, presence of Chl _b_;
+
+Haptophytes (HAPTO_1 merged with HAPTO_2 and HAPTO_4 merged with HAPTO_5 due to consolidation rules):
+* HAPTO_12: Of Chl _c_s, only present Chl _c_<sub>1</sub>, Chl _c_<sub>2</sub> and MgDVP;
+* HAPTO_3: HAPTO_12 + Chl _c_<sub>2</sub>-MGDG;
+* HAPTO_45: HAPTO_3 + Chl _c_<sub>3</sub>. 
+* HAPTO_5: Presence of Chl _c_<sub>3</sub>,
+* HAPTO_6: Presence of Chl _c_<sub>3</sub>, absence of Chl _c_<sub>1</sub>
+* HAPTO_7: Presence of Chl _c_<sub>3</sub>, absence of Chl _c_<sub>1</sub>
+* HAPTO_8: Presence of Chl _c_<sub>3</sub>, absence of Chl _c_<sub>1</sub>
