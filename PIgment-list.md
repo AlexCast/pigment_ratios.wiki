@@ -13,7 +13,7 @@ DVChl_b | DVChl _b_ | Divinyl Chlorophyll _b_
 TChl_b | TChl _b_ | Total Chlorophyll _b_ (Chl _b_ + DVChl _b_)
 Chl_c1 | Chl _c_<sub>1</sub> | Chlorophyll _c_<sub>1</sub>
 Chl_c2 | Chl _c_<sub>2</sub> | Chlorophyll _c_<sub>2</sub>
-Chl_c1_c2 | Chl _c_<sub>1,2</sub> | Chl _c_<sub>1</sub> + Chl _c_<sub>2</sub> + MgDVP
+Chl_c1c2 | Chl _c_<sub>1,2</sub> | Chl _c_<sub>1</sub> + Chl _c_<sub>2</sub> + MgDVP
 Chl_c3 | Chl _c_<sub>3</sub> | Chlorophyll _c_<sub>3</sub>
 MVChl_c3 | MVChl _c_<sub>3</sub> | Monovinyl Chlorophyll _c_<sub>3</sub>
 TChl_c3 | TChl _c_<sub>3</sub> | Total Chlorophyll _c_<sub>3</sub> (Chl _c_<sub>3</sub> + MVChl _c_<sub>3</sub>)
