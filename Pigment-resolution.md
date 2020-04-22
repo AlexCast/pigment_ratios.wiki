@@ -1,8 +1,5 @@
 # Pigment resolution
 
-## Carotenes:
-β,ψ-Carotene (γ-Carotene) and ε,ε-Carotene (ε-Carotene) may not be separated from β,β-Carotene (β-Carotene). If the system does not separate those pigments the value is added to Tβ-Carotene (Tb_Car), which is here defined as the sum of γ-Carotene, ε-Carotene and β-Carotene.
-
 The description of the limitations and comparative performance of different HPLC methods was taken from [Wright & Jeffrey (2006)](https://link.springer.com/chapter/10.1007%2F698_2_003)
 
 The HPLC method of [Wright et al. (1991)](http://doi.org/10.3354/meps077183), recommended in Jeffery et al. (1997) does not separate monovinyl from divinyl forms, therefore those pigments are summed (if co-occuring):
