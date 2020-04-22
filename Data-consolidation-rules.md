@@ -18,3 +18,45 @@ To make the database more specific, a small set of ecological metadata is potent
 
 ## Detailed information per parameter
 
+### Source
+The citation to the source of data. If unpublished, the format is "LastName, unpublished". The full references are provided in a separate file. For unpublished data, it includes the contact and research institute of the  contributor.
+
+### Taxonomic Group
+Taxonomic group broadly associated with Class rank. For some groups this will be Division rank. Those groups for the primary phylogenetic identity to define pigment groups. Accepted values are: 
+* Bolidophytes
+* Chlorarachniophytes
+* Chlorophytes
+* Chrysophytes
+* Cryptomonads
+* Cyanobacteria
+* Diatoms
+* Dictyophytes
+* Dinoflagellates
+* Euglenophytes
+* Eustigmatophytes
+* Glaucocystophytes
+* Mesostigmatophytes
+* Pavlovophytes
+* Pelagophytes
+* Phaeothamniophytes
+* Pinguiophytes
+* Prasinophytes
+* Prymnesiophytes
+* Raphidophytes
+* Rhodophyta
+* Silicoflagellates
+* Synurophytes
+* Trebouxiophytes
+* Xanthophytes
+
+### Genus
+The Genus of the currently accepted species name.
+
+### Current name
+The currently accepted species name. This is retrieved by searching the [WoRMS](http://www.marinespecies.org) database by the reported name of the species in the source document. It is possible to use the WoRMS API to query from command line.
+
+### Reported name
+Species name reported in the source document. It is kept for verification against the original document.
+
+### AphiaID and EOLID
+The codes associated with the species in [WoRMS](http://www.marinespecies.org) (AphiaID) and [EOL](https://eol.org) (EOLID).
