@@ -1,6 +1,6 @@
 # Pigment list
 
-Pigments included in the database.
+Pigments included in the database. Reference pigments and abbreviation from [Egeland et al. (2011)](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton).
 
 ## Chlorophylls:
 Entry | Abbreviation | Pigment |
@@ -32,28 +32,44 @@ Lyco | Lyco | β,ψ-Carotene (Lycopene)
 b_p_Car | β,ψ-Car | β,ψ-Carotene (γ-carotene)
 b_e_Car | β,ε-Car | β,ε-Carotene (α-carotene)
 e_e_Car | ε,ε-Car | ε,ε-Carotene (ε-carotene)
-(Lycopene)
+
+## Xanthophylls:
+Entry | Abbreviation | Pigment |
+---|---|---|
 Allo | Allo | Alloxanthin
 Anth | Anth | Antheraxanthin
 Asta | Asta | Astaxanthin
 But_Fuco | But-Fuco | 19’-Butanoyloxyfucoxanthin
+Calo | Calo | Caloxanthin
 Cantha | Cantha | Canthaxanthin
 Croco | Croco | Crocoxanthin
 b_Crypto | β-Crypto | β-Cryptoxanthin
 Diadchr | Diadchr | Diadinochrome
 Diadino | Diadino | Diadinoxanthin
 Diato | Diato | Diatoxanthin
+Dhlut | Dhlut | Dihydrolutein
 Dino | Dino | Dinoxanthin
+Echin | Echin | Echinenone
 Fuco | Fuco | Fucoxanthin
 c_Fuco | _c_-Fuco | _cis_-Fucoxanthin
 GyrE_2 | GyrE (12:0) | Gyroxanthin diester-2
 GyrE_3 | GyrE (14:0) | Gyroxanthin diester-3
 Hex_Fuco | Hex-Fuco | 19’-Hexanoyloxyfucoxanthin
-4k_Hex_Fuco|  4k-Hex-Fuco | 4-keto-19’-Hexanoyloxyfucoxanthin
-Hydro_Echin | Hydro-Echin | Hydroxyl echinenone
-Neo | Neo | 9’-_cis_ Neoxanthin 
+Hex_kFuco| Hex-kFuco | 19’-Hexanoyloxy-4-ketofucoxanthin
+Lut | Lut | Lutein
+Micral | Micral | Micromonal
+Myxo | Myxo |Myxol quinovoside
+c_Neo | _c_-Neo | 9’-_cis_-Neoxanthin (Neoxanthin)
+t_Neo | _t_-Neo | all-_trans_-Neoxanthin
+Nosto | Nosto | Nostoxanthin
 Perid | Perid | Peridinin 
 Perid_ol | Perid-ol | Peridinol
+Pras | Pras | Prasinoxanthin
+Siph | Siph | Siphonaxanthin
+Siph_do | Siph-do | Siphonaxanthin dodecenoate
+Uri | Uri | Uriolide
+Vauch | Vauch | Vaucheriaxanthin
+Vauch_eo | Vauch-eo | Vaucheriaxanthin ethanoate octanoate
 Viola | Viola | Violaxanthin
 Pyrrho | Pyrrho | Pyrrhoxanthin
 Zea | Zea | Zeaxanthin
