@@ -19,10 +19,10 @@ To make the database more specific, a small set of ecological metadata is potent
 ## Detailed information per parameter
 
 ### Source
-The citation to the source of data. If unpublished, the format is "LastName, unpublished". The full references are provided in a separate file. For unpublished data, it includes the contact and research institute of the  contributor.
+The citation to the source of data. If unpublished, the format is "LastName, unpublished". The full references are provided in a separate file. For unpublished data, it includes the contact and research institute of the  contributor. It is obligatory parameter. 
 
 ### Taxonomic Group
-Taxonomic group broadly associated with Class rank. For some groups this will be Division rank. Those groups for the primary phylogenetic identity to define pigment groups. Accepted values are: 
+Taxonomic group broadly associated with Class rank. For some groups this will be Division rank. Those groups for the primary phylogenetic identity to define pigment groups. It is obligatory parameter. Accepted values are: 
 * Bolidophytes
 * Chlorarachniophytes
 * Chlorophytes
@@ -50,13 +50,32 @@ Taxonomic group broadly associated with Class rank. For some groups this will be
 * Xanthophytes
 
 ### Genus
-The Genus of the currently accepted species name.
+The Genus of the currently accepted species name. It is an optional field and if not validated will contain `NA`.
 
 ### Current name
-The currently accepted species name. This is retrieved by searching the [WoRMS](http://www.marinespecies.org) database by the reported name of the species in the source document. It is possible to use the WoRMS API to query from command line.
+The currently accepted species name. This is retrieved by searching the [WoRMS](http://www.marinespecies.org) database by the reported name of the species in the source document. It is possible to use the WoRMS API to query from command line. It is an optional field and if not validated will contain `NA`.
 
 ### Reported name
 Species name reported in the source document. It is kept for verification against the original document.
 
 ### AphiaID and EOLID
 The codes associated with the species in [WoRMS](http://www.marinespecies.org) (AphiaID) and [EOL](https://eol.org) (EOLID).
+
+### Living
+One of planktonic, benthic or symbiont. This information is gathered from [WoRMS](http://www.marinespecies.org) or [EOL](https://eol.org) when available. It is an optional field and if not validated will contain `NA`.
+
+### Habitat
+The most common habitat. One of marine, brackish, freshwater. This information is gathered from [WoRMS](http://www.marinespecies.org) or [EOL](https://eol.org) when available. It is an optional field and if not validated will contain `NA`.
+
+### Bloom
+Logical (TRUE or FALSE), indicating if it has been observed to form blooms. This information is gathered from [WoRMS](http://www.marinespecies.org) or [EOL](https://eol.org) when available. It is an optional field and if not validated will contain `NA`.
+
+### Toxic
+Logical (TRUE or FALSE), indicating if species is known to produce toxins. This information is gathered from the [IOC-UNESCO Taxonomic Reference List of Harmful Micro Algae](http://www.marinespecies.org/hab/index.php). It is an optional field and if not validated will contain `NA`.
+
+### Light
+Irradiance intensity during cultivation. Three levels are used:
+* Low light (LL): ~10 µmol quanta m<sup>-2</sup> s<sup>-1</sup>;
+* Medium light (ML): ~90 µmol quanta m<sup>-2</sup> s<sup>-1</sup>;
+* High light (HL): > 130 µmol quanta m<sup>-2</sup> s<sup>-1</sup>.
+
