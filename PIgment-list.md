@@ -49,8 +49,6 @@ Dino | Dino | Dinoxanthin
 Echin | Echin | Echinenone
 Fuco | Fuco | Fucoxanthin
 c_Fuco | _c_-Fuco | _cis_-Fucoxanthin
-GyrE_2 | GyrE (12:0) | Gyroxanthin diester-2
-GyrE_3 | GyrE (14:0) | Gyroxanthin diester-3
 Hex_Fuco | Hex-Fuco | 19’-Hexanoyloxyfucoxanthin
 Hex_kFuco| Hex-kFuco | 19’-Hexanoyloxy-4-ketofucoxanthin
 Lut | Lut | Lutein
