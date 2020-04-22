@@ -54,7 +54,7 @@ Hex_kFuco| Hex-kFuco | 19’-Hexanoyloxy-4-ketofucoxanthin
 Lut | Lut | Lutein
 Micral | Micral | Micromonal
 Myxo | Myxo |Myxol quinovoside
-c_Neo | _c_-Neo | 9’-_cis_-Neoxanthin
+c_Neo | _c_-Neo | 9’-_cis_-Neoxanthin (Neoxanthin)
 t_Neo | _t_-Neo | all-_trans_-Neoxanthin
 Neo | Neo | Neoxanthin (_c_-Neo + _t_-Neo)
 Nosto | Nosto | Nostoxanthin
