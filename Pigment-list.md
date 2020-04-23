@@ -54,7 +54,7 @@ N. | Entry | Abbreviation | Pigment |
 41 | Hex_kFuco| Hex-kFuco | 19’-Hexanoyloxy-4-ketofucoxanthin
 42 | Lut | Lut | Lutein
 43 | Micral | Micral | Micromonal
-44 | Myxo | Myxo |Myxol quinovoside
+44 | Myxo | Myxo | Myxoxanthophyll
 45 | c_Neo | _c_-Neo | 9’-_cis_-Neoxanthin (Neoxanthin)
 46 | t_Neo | _t_-Neo | all-_trans_-Neoxanthin
 47 | Nosto | Nosto | Nostoxanthin
