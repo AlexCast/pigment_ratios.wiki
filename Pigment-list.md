@@ -12,59 +12,60 @@ N. | Entry | Abbreviation | Pigment |
 07 | Chl_c1 | Chl _c_<sub>1</sub> | Chlorophyll _c_<sub>1</sub>
 08 | Chl_c2 | Chl _c_<sub>2</sub> | Chlorophyll _c_<sub>2</sub>
 09 | Chl_c1c2 | Chl _c_<sub>1,2</sub> | Chl _c_<sub>1</sub> + Chl _c_<sub>2</sub> + MgDVP
-10 | Chl_c3 | Chl _c_<sub>3</sub> | Chlorophyll _c_<sub>3</sub>
-11 | MVChl_c3 | MVChl _c_<sub>3</sub> | Monovinyl Chlorophyll _c_<sub>3</sub>
-12 | TChl_c3 | TChl _c_<sub>3</sub> | Total Chlorophyll _c_<sub>3</sub> (Chl _c_<sub>3</sub> + MVChl _c_<sub>3</sub>)
-13 | MgDVP | MgDVP | Magnesium 2,4-divinylpheoporphyrin _a_<sub>5</sub> monomethyl ester
-14 | TChl_c | TChl _c_ | Total Chlorophyll _c_ (Chl _c_<sub>1</sub> + Chl _c_<sub>2</sub> + Chl _c_<sub>3</sub> + MVChl _c_<sub>3</sub> + MgDVP)
-15 | Chl_d | Chlorophyll _d_ | Chlorophyll _d_
+10 | Chl_c2_MGDG | Chl _c_<sub>2</sub>-MGDG | Chlorophyll _c_<sub>2</sub>-monogalactosyldiacylglyceride
+11 | Chl_c3 | Chl _c_<sub>3</sub> | Chlorophyll _c_<sub>3</sub>
+12 | MVChl_c3 | MVChl _c_<sub>3</sub> | Monovinyl Chlorophyll _c_<sub>3</sub>
+13 | TChl_c3 | TChl _c_<sub>3</sub> | Total Chlorophyll _c_<sub>3</sub> (Chl _c_<sub>3</sub> + MVChl _c_<sub>3</sub>)
+14 | MgDVP | MgDVP | Magnesium 2,4-divinylpheoporphyrin _a_<sub>5</sub> monomethyl ester
+15 | TChl_c | TChl _c_ | Total Chlorophyll _c_ (Chl _c_<sub>1</sub> + Chl _c_<sub>2</sub> + Chl _c_<sub>3</sub> + MVChl _c_<sub>3</sub> + MgDVP)
+16 | Chl_d | Chlorophyll _d_ | Chlorophyll _d_
 
 ## Carotenes:
 N. | Entry | Abbreviation | Pigment |
 ---|---|---|---|
-16 | b_e_Car | β,ε-Car | β,ε-Carotene (α-carotene)
-17 | b_b_Car | β,β-Car | β,β-Carotene (β-carotene)
-18 | Caro | Caro | Carotene (β,ε-Car + β,β-Car)
-19 | c_b_b_Car | _c_-β,β-Car | _cis_-β,β-Carotene
-20 | e_e_Car | ε,ε-Car | ε,ε-Carotene (ε-carotene)
-21 | b_p_Car | β,ψ-Car | β,ψ-Carotene (γ-carotene)
-22 | Lyco | Lyco | ψ,ψ-Carotene (Lycopene)
+17 | b_e_Car | β,ε-Car | β,ε-Carotene (α-carotene)
+18 | b_b_Car | β,β-Car | β,β-Carotene (β-carotene)
+19 | Caro | Caro | Carotene (β,ε-Car + β,β-Car)
+20 | c_b_b_Car | _c_-β,β-Car | _cis_-β,β-Carotene
+21 | e_e_Car | ε,ε-Car | ε,ε-Carotene (ε-carotene)
+22 | b_p_Car | β,ψ-Car | β,ψ-Carotene (γ-carotene)
+23 | Lyco | Lyco | ψ,ψ-Carotene (Lycopene)
 
 ## Xanthophylls:
 N. | Entry | Abbreviation | Pigment |
 ---|---|---|---|
-23 | Allo | Allo | Alloxanthin
-24 | Anth | Anth | Antheraxanthin
-25 | Asta | Asta | Astaxanthin
-26 | Calo | Calo | Caloxanthin
-27 | Cantha | Cantha | Canthaxanthin
-28 | Croco | Croco | Crocoxanthin
-29 | b_Crypto | β-Crypto | β-Cryptoxanthin
-30 | Diadchr | Diadchr | Diadinochrome
-31 | Diadino | Diadino | Diadinoxanthin
-32 | Diato | Diato | Diatoxanthin
-33 | Dhlut | Dhlut | Dihydrolutein
-34 | Dino | Dino | Dinoxanthin
-35 | Echin | Echin | Echinenone
-36 | Fuco | Fuco | Fucoxanthin
-37 | c_Fuco | _c_-Fuco | _cis_-Fucoxanthin
-38 | But_Fuco | But-Fuco | 19’-Butanoyloxyfucoxanthin
-39 | Hex_Fuco | Hex-Fuco | 19’-Hexanoyloxyfucoxanthin
-40 | Hex_kFuco| Hex-kFuco | 19’-Hexanoyloxy-4-ketofucoxanthin
-41 | Lut | Lut | Lutein
-42 | Micral | Micral | Micromonal
-43 | Myxo | Myxo |Myxol quinovoside
-44 | c_Neo | _c_-Neo | 9’-_cis_-Neoxanthin (Neoxanthin)
-45 | t_Neo | _t_-Neo | all-_trans_-Neoxanthin
-46 | Nosto | Nosto | Nostoxanthin
-47 | Perid | Perid | Peridinin 
-48 | Perid_ol | Perid-ol | Peridinol
-49 | Pras | Pras | Prasinoxanthin
-50 | Siph | Siph | Siphonaxanthin
-51 | Siph_do | Siph-do | Siphonaxanthin dodecenoate
-52 | Uri | Uri | Uriolide
-53 | Vauch | Vauch | Vaucheriaxanthin
-54 | Vauch_eo | Vauch-eo | Vaucheriaxanthin ethanoate octanoate
-55 | Viola | Viola | Violaxanthin
-56 | Pyrrho | Pyrrho | Pyrrhoxanthin
-57 | Zea | Zea | Zeaxanthin
+24 | Allo | Allo | Alloxanthin
+25 | Anth | Anth | Antheraxanthin
+26 | Asta | Asta | Astaxanthin
+27 | Calo | Calo | Caloxanthin
+28 | Cantha | Cantha | Canthaxanthin
+29 | Croco | Croco | Crocoxanthin
+30 | b_Crypto | β-Crypto | β-Cryptoxanthin
+31 | Diadchr | Diadchr | Diadinochrome
+32 | Diadino | Diadino | Diadinoxanthin
+33 | Diato | Diato | Diatoxanthin
+34 | Dhlut | Dhlut | Dihydrolutein
+35 | Dino | Dino | Dinoxanthin
+36 | Echin | Echin | Echinenone
+37 | Fuco | Fuco | Fucoxanthin
+38 | c_Fuco | _c_-Fuco | _cis_-Fucoxanthin
+39 | But_Fuco | But-Fuco | 19’-Butanoyloxyfucoxanthin
+40 | Hex_Fuco | Hex-Fuco | 19’-Hexanoyloxyfucoxanthin
+41 | Hex_kFuco| Hex-kFuco | 19’-Hexanoyloxy-4-ketofucoxanthin
+42 | Lut | Lut | Lutein
+43 | Micral | Micral | Micromonal
+44 | Myxo | Myxo |Myxol quinovoside
+45 | c_Neo | _c_-Neo | 9’-_cis_-Neoxanthin (Neoxanthin)
+46 | t_Neo | _t_-Neo | all-_trans_-Neoxanthin
+47 | Nosto | Nosto | Nostoxanthin
+48 | Perid | Perid | Peridinin 
+49 | Perid_ol | Perid-ol | Peridinol
+50 | Pras | Pras | Prasinoxanthin
+51 | Siph | Siph | Siphonaxanthin
+52 | Siph_do | Siph-do | Siphonaxanthin dodecenoate
+53 | Uri | Uri | Uriolide
+54 | Vauch | Vauch | Vaucheriaxanthin
+55 | Vauch_eo | Vauch-eo | Vaucheriaxanthin ethanoate octanoate
+56 | Viola | Viola | Violaxanthin
+57 | Pyrrho | Pyrrho | Pyrrhoxanthin
+58 | Zea | Zea | Zeaxanthin
