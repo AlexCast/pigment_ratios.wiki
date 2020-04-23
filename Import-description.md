@@ -12,7 +12,7 @@ Numerical values of Tables 3, 4 and 5 were imported, noting that "Neo" correspon
 
 [Liu et al. (2014)](http://link.springer.com/10.1007/s11802-014-2448-1) provide HPLC measurements of 31 species known to form harmful algal blooms (HABs). The HPLC method used in this study is the one from [Zapata et al. (2000)](http://doi.org/10.3354/meps195029). It is not clear from the methods if the pigment ratios concern mass ratios of molar ratios. The authors state that molar extinction coefficients were used to retrieve pigment (molar?) concentration from absorbance, but use mass concentrations in other parts of the study. Data is inferred to be molar ratios since it matches in magnitude species in common in the study of [Zapata et al. (2012)](http://www.int-res.com/abstracts/meps/v465/p33-52/).
 
-Numerical information from Table 4 is imported, with blanks interpreted as zeros. For some species with simple chromatograms, addition absence information was retrieved visually. Chl _b_ was set to zero in diatoms and dinoflagellates, the last with Perid and therefore `DINO_1`.
+Numerical information from Table 4 is imported, with blanks interpreted as zeros. For some species with simple chromatograms, additional absence information was retrieved visually. Chl _b_ was set to zero in diatoms and dinoflagellates, the last with Perid and therefore `DINO_1`.
 
 # Schlüter et al. (2000, 2006)
 
