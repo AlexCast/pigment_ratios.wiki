@@ -1,6 +1,6 @@
 # Pigment resolution
 
-When importing a data base, is important to recognize the HPLC method used and the the pigments that are not resolved by the method. This allow proper interpretation of data into the correct pigment or pigment sums in the database. The description of the limitations and comparative performance of different HPLC methods was taken from [Wright & Jeffrey (2006)](https://link.springer.com/chapter/10.1007%2F698_2_003).
+When importing a data base, is important to recognize the HPLC method used and the the pigments that are not resolved by the method. This allow proper interpretation of data into the correct pigment or pigment sums in the database. In many cases this is not important for HPLC determinations of unialgal cultures, since overlapping pigments do not co-occur in a taxonomic group. The description of the limitations and comparative performance of different HPLC methods was taken from [Wright & Jeffrey (2006)](https://link.springer.com/chapter/10.1007%2F698_2_003). 
 
 The HPLC method of [Wright et al. (1991)](http://doi.org/10.3354/meps077183), recommended in Jeffery et al. (1997) does not separate monovinyl from divinyl forms, therefore those pigments are summed (if co-occuring):
 * Chl _a_, DVChl _a_;
