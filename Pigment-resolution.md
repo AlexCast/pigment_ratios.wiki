@@ -13,6 +13,8 @@ The HPLC method of [Wright et al. (1991)](http://doi.org/10.3354/meps077183), re
 * _c_-But-Fuco, _t_-Neo;
 * Hex-Fuco, Hex-kFuco, _c_-Neo;
 
+Not much information is available on the resolution of [Garrido & Zapata (1997)](http://link.springer.com/10.1007/BF02466514). It allows separation of Chl _c_ forms but at expense of resolution in the carotenoids.
+
 The HPLC method of [Zapata et al. (2000)](http://doi.org/10.3354/meps195029) separate many forms of Chl _c_, which is particularly important for Haptophytes. The few unresolved pigments are:
 * Chl _b_, DVChl _b_;
 * Micral, Diadchr;
