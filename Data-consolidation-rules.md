@@ -26,7 +26,7 @@ Taxonomic group broadly associated with Class rank. For some groups this will be
 * Chlorophytes (CHLORO_1);
 * Chrysophytes (CRYSO_1);
 * Cryptomonads (CRYPTO_1);
-* Cyanobacteria ()
+* Cyanobacteria (CYANO_1, CYANO_2, CYANO_3, CYANO_4, CYANO_5)
 * Diatoms (DIATO_1, DIATO_2, DIATO_3);
 * Dictyophytes (DICTYO_1);
 * Dinoflagellates (DINO_1, DINO_2, DINO_3, DINO_4, DINO_5);
