@@ -79,6 +79,15 @@ Irradiance intensity during cultivation. Three levels are used:
 ### Pigment group
 The pigment group that the organism represent. This classification follows the descriptions of [Jeffrey et al., (2011)](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton) which is simplified in [Higgins et al (2011)](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton) considering application in chemical taxonomy. For most groups listed in "Taxonomic Group", there is only one pigment group. Below are listed the diagnostic pigment presence / absence for the taxonomic groups with more than one pigment group. Note that in the case of Haptophytes, the diversity of pigment groups identified in [Zapata et al. (2004)](http://www.int-res.com/abstracts/meps/v270/p83-102/) (reproduced in [Jeffrey et al., 2011](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton)) had to be reduced due to consolidation rules (which defines [pigments included in the database](https://github.com/AlexCast/pigment_ratios/wiki/PIgment-list)). Based on the pigment ratios for those Haptophyte pigment groups as described in [Zapata et al. (2004)](http://www.int-res.com/abstracts/meps/v270/p83-102/), the merge results only in loss of resolution, not an artificial increase in variance of pigment ratios. If it is not possible to classify which variant, classification is "NAME_X", e.g., HAPTO_X. Abbreviations are listed in the [pigment list](https://github.com/AlexCast/pigment_ratios/wiki/PIgment-list).
 
+Cyanobacteria:
+UNDER DEVELOPMENT;
+
+Chlorophytes:
+UNDER DEVELOPMENT;
+
+Prasinophytes:
+UNDER DEVELOPMENT;
+
 Diatoms:
 * DIATO_1: Presence of Chl _c_<sub>1</sub> and presence of Chl _c_<sub>2</sub>;
 * DIATO_2: Absence of Chl _c_<sub>1</sub> and presence of Chl _c_<sub>3</sub>;
