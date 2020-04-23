@@ -39,7 +39,7 @@ Taxonomic group broadly associated with Class rank. For some groups this will be
 * Phaeothamniophytes (PHAEOTHAM_1);
 * Pinguiophytes (PINGUIO_1);
 * Prasinophytes (PRASINO_1, PRASINO_2, PRASINO_3);
-* Prymnesiophytes (HAPTO_3, HAPTO_45, HAPTO_6, HAPTO_7, HAPTO_8);
+* Prymnesiophytes (HAPTO_3, HAPTO_4, HAPTO_4, HAPTO_6, HAPTO_7, HAPTO_8);
 * Raphidophytes (RAPHIDO_1);
 * Rhodophyta (RHODO_1);
 * Synurophytes (SYNURO_1);
@@ -80,7 +80,11 @@ Irradiance intensity during cultivation. Three levels are used:
 The pigment group that the organism represent. This classification follows the descriptions of [Jeffrey et al., (2011)](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton) which is simplified in [Higgins et al (2011)](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton) considering application in chemical taxonomy. For most groups listed in "Taxonomic Group", there is only one pigment group. Below are listed the diagnostic pigment presence / absence for the taxonomic groups with more than one pigment group. Note that in the case of Haptophytes, the diversity of pigment groups identified in [Zapata et al. (2004)](http://www.int-res.com/abstracts/meps/v270/p83-102/) (reproduced in [Jeffrey et al., 2011](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton)) had to be reduced due to consolidation rules (which defines [pigments included in the database](https://github.com/AlexCast/pigment_ratios/wiki/PIgment-list)). Based on the pigment ratios for those Haptophyte pigment groups as described in [Zapata et al. (2004)](http://www.int-res.com/abstracts/meps/v270/p83-102/), the merge results only in loss of resolution, not an artificial increase in variance of pigment ratios. If it is not possible to classify which variant, classification is "NAME_X", e.g., HAPTO_X. Abbreviations are listed in the [pigment list](https://github.com/AlexCast/pigment_ratios/wiki/PIgment-list).
 
 Cyanobacteria:
-UNDER DEVELOPMENT;
+* CYANO_1:
+* CYANO_2:
+* CYANO_3:
+* CYANO_4:
+* CYANO_5:
 
 Chlorophytes:
 UNDER DEVELOPMENT;
@@ -100,13 +104,14 @@ Dinoflagellates:
 * DINO_4: Absence of Perid, presence of Allo;
 * DINO_5: Absence of Perid and Chl _c_<sub>2</sub>, presence of Chl _b_;
 
-Haptophytes (HAPTO_1 merged with HAPTO_2 and HAPTO_4 merged with HAPTO_5 due to consolidation rules):
+Haptophytes (HAPTO_1 merged with HAPTO_2 due to consolidation rules):
 * HAPTO_12: Of Chl _c_s, only present Chl _c_<sub>1</sub>, Chl _c_<sub>2</sub> and MgDVP;
-* HAPTO_3: HAPTO_12 + Chl _c_<sub>2</sub>-MGDG;
-* HAPTO_45: HAPTO_3 + Chl _c_<sub>3</sub>;
-* HAPTO_6: Presence of MVChl _c_<sub>3</sub>;
-* HAPTO_7: DECIDE IF MERGE WHEN ADDING ZAPATA ET AL 2004
-* HAPTO_8: DECIDE IF MERGE WHEN ADDING ZAPATA ET AL 2004
+* HAPTO_3: HAPTO_12 + Chl _c_<sub>2</sub>-MGDG[18/14];
+* HAPTO_4: HAPTO_3 + Chl _c_<sub>3</sub>;
+* HAPTO_5: HAPTO_4 + Hex_kFuco;
+* HAPTO_6: Presence of MVChl _c_<sub>3</sub> and absence of Chl _c_<sub>1</sub>;
+* HAPTO_7: HAPTO_4, absence of Chl _c_<sub>1</sub> with presence of Chl _c_<sub>2</sub>-MGDG[14/14];
+* HAPTO_8: The same as HAPTO_7, but without Chl _c_<sub>2</sub>-MGDG[14/14];
 
 ### Pigment ratios
 The next set of parameters are individual pigments and some aggregates defined in systems with lower pigment resolution, depending on HPLC system (see [pigment resolution](https://github.com/AlexCast/pigment_ratios/wiki/Pigment-resolution)). The list of included pigments, their abbreviations and alphanumeric codes is available [here](https://github.com/AlexCast/pigment_ratios/wiki/PIgment-list). A small subset of the know pigments is included, and in particular, pigments lacking proper identification are not included.
