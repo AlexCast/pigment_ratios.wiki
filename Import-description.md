@@ -8,6 +8,9 @@ Numerical values of Tables 3, 4 and 5 were imported, noting that "Neo" correspon
 
 [Zapata et al. (2012)](http://www.int-res.com/abstracts/meps/v465/p33-52/) provides one additional pigment group than Jeffrey et al (2011), but mainly based on pigments that are not included in this database. Zapata's groups 2 and 3 were merged as DINO_2 in Jeffrey's, since those correspond to Dinoflagellates containing Chl _c_<sub>3</sub>. The other groups are easy to assign based on the correspondence between their classifications and on the obvious pigment patterns in the dinoflagellate pigment groups.
 
+# Zapata et al. (2004)
+[Zapata et al. (2004)](http://www.int-res.com/abstracts/meps/v270/p83-102/) provide HPLC measurements for 37 species  of Haptophytes. The authors used HPLC methods of [Zapata et al. (2000)](http://www.int-res.com/abstracts/meps/v195/p29-45/) and [Garrido & Zapata (1997)](http://link.springer.com/10.1007/BF02466514). Data is provided as molar ratios.
+
 # Liu et al. (2014)
 
 [Liu et al. (2014)](http://link.springer.com/10.1007/s11802-014-2448-1) provide HPLC measurements of 31 species known to form harmful algal blooms (HABs). The HPLC method used in this study is the one from [Zapata et al. (2000)](http://doi.org/10.3354/meps195029). It is not clear from the methods if the pigment ratios concern mass ratios of molar ratios. The authors state that molar extinction coefficients were used to retrieve pigment (molar?) concentration from absorbance, but use mass concentrations in other parts of the study. Data is inferred to be molar ratios since it matches in magnitude species in common in the study of [Zapata et al. (2012)](http://www.int-res.com/abstracts/meps/v465/p33-52/).
