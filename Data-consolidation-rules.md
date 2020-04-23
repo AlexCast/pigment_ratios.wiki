@@ -99,7 +99,7 @@ Haptophytes (HAPTO_1 merged with HAPTO_2 and HAPTO_4 merged with HAPTO_5 due to 
 * HAPTO_7: DECIDE IF MERGE WHEN ADDING ZAPATA ET AL 2004
 * HAPTO_8: DECIDE IF MERGE WHEN ADDING ZAPATA ET AL 2004
 
-### Pigment (Molar) ratios
+### Pigment ratios
 The next set of parameters are individual pigments and some aggregates defined in systems with lower pigment resolution, depending on HPLC system (see [pigment resolution](https://github.com/AlexCast/pigment_ratios/wiki/Pigment-resolution)). The list of included pigments, their abbreviations and alphanumeric codes is available [here](https://github.com/AlexCast/pigment_ratios/wiki/PIgment-list). A small subset of the know pigments is included, and in particular, pigments lacking proper identification are not included.
 
 Pigment ratios are provided in two formats: as mass rations and as molar ratios. Conversions, when importing a database, are made using the molecular weight of the pigments available in the data sheets of [Jeffrey et al. (1997)](https://unesdoc.unesco.org/ark:/48223/pf0000105485) and [Egeland et al. (2011)](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton). The molar weight of the pigments included in this database is available as a separate file.
