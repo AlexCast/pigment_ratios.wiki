@@ -9,7 +9,8 @@ Numerical values of Tables 3, 4 and 5 were imported, noting that "Neo" correspon
 [Zapata et al. (2012)](http://www.int-res.com/abstracts/meps/v465/p33-52/) provides one additional pigment group than Jeffrey et al (2011), but mainly based on pigments that are not included in this database. Zapata's groups 2 and 3 were merged as DINO_2 in Jeffrey's, since those correspond to Dinoflagellates containing Chl _c_<sub>3</sub>. The other groups are easy to assign based on the correspondence between their classifications and on the obvious pigment patterns in the dinoflagellate pigment groups.
 
 # Zapata et al. (2004)
-[Zapata et al. (2004)](http://www.int-res.com/abstracts/meps/v270/p83-102/) provide HPLC measurements for 37 species  of Haptophytes. The authors used HPLC methods of [Zapata et al. (2000)](http://www.int-res.com/abstracts/meps/v195/p29-45/) and [Garrido & Zapata (1997)](http://link.springer.com/10.1007/BF02466514). Data is provided as molar ratios.
+
+[Zapata et al. (2004)](http://www.int-res.com/abstracts/meps/v270/p83-102/) provide HPLC measurements for 37 species  of Haptophytes. The authors used HPLC methods of [Zapata et al. (2000)](http://www.int-res.com/abstracts/meps/v195/p29-45/) and [Garrido & Zapata (1997)](http://link.springer.com/10.1007/BF02466514). Data is provided as molar ratios. The Chl named "Chl _c_<sub>2</sub> _P. gyr_ type" and Chl _c_<sub>2</sub>-MGDG[14/14] were not imported.
 
 # Liu et al. (2014)
 
