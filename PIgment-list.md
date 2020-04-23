@@ -1,5 +1,3 @@
-# Pigment list
-
 Pigments included in the database. Considering the objective of the database, degradation products are not included. Pigments typically present in sediments not included in the current version. Reference pigments and abbreviation from [Jeffrey et al. (1997)](https://unesdoc.unesco.org/ark:/48223/pf0000105485) and [Egeland et al. (2011)](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton).
 
 ## Chlorophylls:
