@@ -58,16 +58,15 @@ N. | Entry | Abbreviation | Pigment |
 43 | Myxo | Myxo |Myxol quinovoside
 44 | c_Neo | _c_-Neo | 9’-_cis_-Neoxanthin (Neoxanthin)
 45 | t_Neo | _t_-Neo | all-_trans_-Neoxanthin
-46 | Neo | Neo | Neoxanthin (_c_-Neo + _t_-Neo)
-47 | Nosto | Nosto | Nostoxanthin
-48 | Perid | Perid | Peridinin 
-49 | Perid_ol | Perid-ol | Peridinol
-50 | Pras | Pras | Prasinoxanthin
-51 | Siph | Siph | Siphonaxanthin
-52 | Siph_do | Siph-do | Siphonaxanthin dodecenoate
-53 | Uri | Uri | Uriolide
-54 | Vauch | Vauch | Vaucheriaxanthin
-55 | Vauch_eo | Vauch-eo | Vaucheriaxanthin ethanoate octanoate
-56 | Viola | Viola | Violaxanthin
-57 | Pyrrho | Pyrrho | Pyrrhoxanthin
-58 | Zea | Zea | Zeaxanthin
+46 | Nosto | Nosto | Nostoxanthin
+47 | Perid | Perid | Peridinin 
+48 | Perid_ol | Perid-ol | Peridinol
+49 | Pras | Pras | Prasinoxanthin
+50 | Siph | Siph | Siphonaxanthin
+51 | Siph_do | Siph-do | Siphonaxanthin dodecenoate
+52 | Uri | Uri | Uriolide
+53 | Vauch | Vauch | Vaucheriaxanthin
+54 | Vauch_eo | Vauch-eo | Vaucheriaxanthin ethanoate octanoate
+55 | Viola | Viola | Violaxanthin
+56 | Pyrrho | Pyrrho | Pyrrhoxanthin
+57 | Zea | Zea | Zeaxanthin
