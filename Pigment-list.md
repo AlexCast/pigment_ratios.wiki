@@ -12,7 +12,7 @@ N. | Entry | Abbreviation | Pigment |
 07 | Chl_c1 | Chl _c_<sub>1</sub> | Chlorophyll _c_<sub>1</sub>
 08 | Chl_c2 | Chl _c_<sub>2</sub> | Chlorophyll _c_<sub>2</sub>
 09 | Chl_c1c2 | Chl _c_<sub>1,2</sub> | Chl _c_<sub>1</sub> + Chl _c_<sub>2</sub> + MgDVP
-10 | Chl_c2_MGDG | Chl _c_<sub>2</sub>-MGDG[18/14] | Chlorophyll _c_<sub>2</sub>-monogalactosyldiacylglyceride [18/14]
+10 | Chl_c2_MGDG | Chl _c_<sub>2</sub>-MGDG-[18/14] | Chlorophyll _c_<sub>2</sub>-monogalactosyldiacylglyceride-[18/14]
 11 | Chl_c3 | Chl _c_<sub>3</sub> | Chlorophyll _c_<sub>3</sub>
 12 | MVChl_c3 | MVChl _c_<sub>3</sub> | Monovinyl Chlorophyll _c_<sub>3</sub>
 13 | TChl_c3 | TChl _c_<sub>3</sub> | Total Chlorophyll _c_<sub>3</sub> (Chl _c_<sub>3</sub> + MVChl _c_<sub>3</sub>)
