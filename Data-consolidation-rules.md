@@ -81,7 +81,7 @@ The pigment group that the organism represent. This classification follows the d
 
 Cyanobacteria:
 * CYANO_1: Presence of Myxo;
-* CYANO_2: Present only Chl _a_, β,β-Car and Zea (traces of MgDVP);
+* CYANO_2: Presence only of Chl _a_, β,β-Car and Zea (traces of MgDVP);
 * CYANO_3: Absence of Myxo, presence of Chl _b_;
 * CYANO_4: Absence of Chl _a_ and presence of DVChl _a_, DVChl _b_, β,ε-Car;
 * CYANO_5: Presence of Chl _d_;
