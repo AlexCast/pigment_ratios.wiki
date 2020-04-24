@@ -36,19 +36,19 @@ N. | Entry | Abbreviation | Pigment |
 ---|---|---|---|
 24 | Allo | Allo | Alloxanthin
 25 | Anth | Anth | Antheraxanthin
-26 | Asta | Asta | Astaxanthin
-27 | Calo | Calo | Caloxanthin
-28 | Cantha | Cantha | Canthaxanthin
-29 | Croco | Croco | Crocoxanthin
-30 | b_Crypto | β-Crypto | β-Cryptoxanthin
-31 | Diadchr | Diadchr | Diadinochrome
-32 | Diadino | Diadino | Diadinoxanthin
-33 | Diato | Diato | Diatoxanthin
-34 | Dhlut | Dhlut | Dihydrolutein
-35 | Dino | Dino | Dinoxanthin
-36 | Echin | Echin | Echinenone
-37 | Fuco | Fuco | Fucoxanthin
-38 | c_Fuco | _c_-Fuco | _cis_-Fucoxanthin
+26 | Aph | Aph | Aphanizophyll
+27 | Asta | Asta | Astaxanthin
+28 | Calo | Calo | Caloxanthin
+29 | Cantha | Cantha | Canthaxanthin
+30 | Croco | Croco | Crocoxanthin
+31 | b_Crypto | β-Crypto | β-Cryptoxanthin
+32 | Diadchr | Diadchr | Diadinochrome
+33 | Diadino | Diadino | Diadinoxanthin
+34 | Diato | Diato | Diatoxanthin
+35 | Dhlut | Dhlut | Dihydrolutein
+36 | Dino | Dino | Dinoxanthin
+37 | Echin | Echin | Echinenone
+38 | Fuco | Fuco | Fucoxanthin
 39 | But_Fuco | But-Fuco | 19’-Butanoyloxyfucoxanthin
 40 | Hex_Fuco | Hex-Fuco | 19’-Hexanoyloxyfucoxanthin
 41 | Hex_kFuco| Hex-kFuco | 19’-Hexanoyloxy-4-ketofucoxanthin
@@ -58,14 +58,14 @@ N. | Entry | Abbreviation | Pigment |
 45 | c_Neo | _c_-Neo | 9’-_cis_-Neoxanthin (Neoxanthin)
 46 | t_Neo | _t_-Neo | all-_trans_-Neoxanthin
 47 | Nosto | Nosto | Nostoxanthin
-48 | Perid | Perid | Peridinin 
-49 | Perid_ol | Perid-ol | Peridinol
-50 | Pras | Pras | Prasinoxanthin
-51 | Siph | Siph | Siphonaxanthin
-52 | Siph_do | Siph-do | Siphonaxanthin dodecenoate (Siphonein)
-53 | Uri | Uri | Uriolide
-54 | Vauch | Vauch | Vaucheriaxanthin
-55 | Vauch_eo | Vauch-eo | Vaucheriaxanthin ethanoate octanoate
-56 | Viola | Viola | Violaxanthin
-57 | Pyrrho | Pyrrho | Pyrrhoxanthin
+48 | Oscil | Oscil | Oscillol diquinovoside (Oscillaxanthin)
+49 | Perid | Perid | Peridinin 
+50 | Perid_ol | Perid-ol | Peridinol
+51 | Pras | Pras | Prasinoxanthin
+52 | Siph | Siph | Siphonaxanthin
+53 | Siph_do | Siph-do | Siphonaxanthin dodecenoate (Siphonein)
+54 | Uri | Uri | Uriolide
+55 | Vauch | Vauch | Vaucheriaxanthin
+56 | Vauch_eo | Vauch-eo | Vaucheriaxanthin ethanoate octanoate
+57 | Viola | Viola | Violaxanthin
 58 | Zea | Zea | Zeaxanthin
