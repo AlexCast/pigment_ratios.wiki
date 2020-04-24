@@ -23,7 +23,7 @@ The citation to the source of data. If unpublished, the format is "LastName, unp
 Taxonomic group broadly associated with Class rank. For some groups this will be Division rank. Those groups form the primary taxonomic identity to define pigment groups (shown in parenthesis below). It is obligatory parameter. Accepted values are ([Jeffrey et al., 2011](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton)): 
 * Bolidophytes (BOLIDO-1);
 * Chlorarachniophytes (CHLORARACH_1);
-* Chlorophytes (CHLORO_1);
+* Chlorophytes (CHLORO_1, CHLORO_2);
 * Chrysophytes (CRYSO_1);
 * Cryptomonads (CRYPTO_1);
 * Cyanobacteria (CYANO_1, CYANO_2, CYANO_3, CYANO_4, CYANO_5)
@@ -87,7 +87,8 @@ Cyanobacteria:
 * CYANO_5: Presence of Chl _d_;
 
 Chlorophytes:
-UNDER DEVELOPMENT;
+* CHLORO_1: Base type (absence of Pras and Siph);
+* CHLORO_2: Presence of Pras and Siph;
 
 Prasinophytes:
 * PRASINO_1: Base type (absence of Pras and Siph);
