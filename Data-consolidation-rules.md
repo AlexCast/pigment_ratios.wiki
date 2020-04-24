@@ -59,7 +59,7 @@ Species name reported in the source document. It is kept for verification agains
 The codes associated with the species in [WoRMS](http://www.marinespecies.org) (AphiaID) and [EOL](https://eol.org) (EOLID).
 
 ### Living mode
-One of planktonic, benthic or symbiont. This information is gathered from [WoRMS](http://www.marinespecies.org) or [EOL](https://eol.org) when available. It is an optional field and if not validated will contain `NA`.
+One of planktonic, benthic, symbiont or macroalgae (possibly part of the plankton in one stage of the life cycle). This information is gathered from [WoRMS](http://www.marinespecies.org) or [EOL](https://eol.org) when available. It is an optional field and if not validated will contain `NA`.
 
 ### Habitat
 The most common habitat. One of: marine, brackish, freshwater. This information is gathered from [WoRMS](http://www.marinespecies.org) or [EOL](https://eol.org) when available. It is an optional field and if not validated will contain `NA`.
