@@ -90,7 +90,9 @@ Chlorophytes:
 UNDER DEVELOPMENT;
 
 Prasinophytes:
-UNDER DEVELOPMENT;
+* PRASINO_1: Base type (absence of Pras and Siph);
+* PRASINO_2: Presence of Siph;
+* PRASINO_3: Presence of Pras;
 
 Diatoms:
 * DIATO_1: Presence of Chl _c_<sub>1</sub> and presence of Chl _c_<sub>2</sub>;
