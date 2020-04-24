@@ -62,7 +62,7 @@ N. | Entry | Abbreviation | Pigment |
 49 | Perid_ol | Perid-ol | Peridinol
 50 | Pras | Pras | Prasinoxanthin
 51 | Siph | Siph | Siphonaxanthin
-52 | Siph_do | Siph-do | Siphonaxanthin dodecenoate
+52 | Siph_do | Siph-do | Siphonaxanthin dodecenoate (Siphonein)
 53 | Uri | Uri | Uriolide
 54 | Vauch | Vauch | Vaucheriaxanthin
 55 | Vauch_eo | Vauch-eo | Vaucheriaxanthin ethanoate octanoate
