@@ -12,6 +12,11 @@ Numerical values of Tables 3, 4 and 5 were imported, noting that "Neo" correspon
 
 [Zapata et al. (2004)](http://www.int-res.com/abstracts/meps/v270/p83-102/) provide HPLC measurements for 37 species  of Haptophytes. The authors used HPLC methods of [Zapata et al. (2000)](http://www.int-res.com/abstracts/meps/v195/p29-45/) and [Garrido & Zapata (1997)](http://link.springer.com/10.1007/BF02466514). Data is provided as molar ratios. The Chl named "Chl _c_<sub>2</sub> _P. gyr_ type" and Chl _c_<sub>2</sub>-MGDG[14/14] were not imported.
 
+# Lauridsen et al. (2011)
+[Lauridsen et al. (2011)](http://doi.wiley.com/10.1111/j.1365-2427.2011.02588.x) provide HPLC measurements for 15 species of oligo-mesotrophic freshwater lakes. The HPLC system used is that of [van Heukelem and Thomas (2001)](http://linkinghub.elsevier.com/retrieve/pii/S0378434700006034) and data is provided as mass ratios.
+
+For Clorophytes, the values of Chlide _b_ and Chl _b_ were summed for the Chl _b_ entry in the database and the value of β,β-Car attributed to Caro (= β,ε-Car + β,β-Car) since β,ε-Car and β,β-Car co-elude in the HPLC method used and Chlorophytes present both pigments. The taxa _Stichococcus sp._ was changed to Trebouxiophytes, according to taxonomy in WoRMS.
+
 # Liu et al. (2014)
 
 [Liu et al. (2014)](http://link.springer.com/10.1007/s11802-014-2448-1) provide HPLC measurements of 31 species known to form harmful algal blooms (HABs). The HPLC method used in this study is the one from [Zapata et al. (2000)](http://doi.org/10.3354/meps195029). It is not clear from the methods if the pigment ratios concern mass ratios of molar ratios. The authors state that molar extinction coefficients were used to retrieve pigment (molar?) concentration from absorbance, but use mass concentrations in other parts of the study. Data is inferred to be molar ratios since it matches in magnitude species in common in the study of [Zapata et al. (2012)](http://www.int-res.com/abstracts/meps/v465/p33-52/).
