@@ -9,7 +9,7 @@ For Clorophytes, the values of Chlide _b_ and Chl _b_ were summed for the Chl _b
 
 [Liu et al. (2014)](http://link.springer.com/10.1007/s11802-014-2448-1) provide HPLC measurements of 31 species known to form harmful algal blooms (HABs). The HPLC method used in this study is the one from [Zapata et al. (2000)](http://doi.org/10.3354/meps195029). It is not clear from the methods if the pigment ratios concern mass ratios of molar ratios. The authors state that molar extinction coefficients were used to retrieve pigment (molar?) concentration from absorbance, but use mass concentrations in other parts of the study. Data is inferred to be molar ratios since it matches in magnitude species in common in the study of [Zapata et al. (2012)](http://www.int-res.com/abstracts/meps/v465/p33-52/).
 
-Numerical information from Table 4 is imported, with blanks interpreted as zeros. Absences as per the pigment distribution table (aux directory) as added as zeros.
+Numerical information from Table 4 is imported, with blanks interpreted as zeros. We note however that although no value of Chl _c_<sub>3</sub> is listed for _Pseudo-nitzschia pungens_, the study of [Zapata et al. (2011)](http://doi.wiley.com/10.1111/j.1529-8817.2011.01055.x) using several strains consistently found Chl _c_<sub>3</sub> for this species. Thefore is is classified as `DIATO_3`. Absences as per the pigment distribution table (aux directory) as added as zeros.
 
 # Schlüter et al. (2000, 2004, 2006)
 
@@ -17,8 +17,10 @@ Numerical information from Table 4 is imported, with blanks interpreted as zeros
 
 Carotenes were provided as a sum of all carotenes and it is attributed to Car, despite the database definition of Car as only the combination of β,ε-Car and β,β-Car. While the resolution between But-Fuco and Siph is not large, authors provide independent values for those pigments and no adjustment is made. The same is true for the separation between MgDVP and Chl _c_<sub>1,2</sub>. For pigments that are not resolved by the HPLC method used, the combined pigment form was added when part of the pigment set of the database (e.g., there is no pigment combination of Hex-Fuco and Hex-kFuco in the database) and also attributed to individual pigments if it was possible to resolve it from the known pigment distribution (e.g., attribution of Chl _c_<sub>1,2</sub> to Chl _c_<sub>1</sub> or Chl _c_<sub>2</sub> depending on taxonomic and pigment group, when possible). For the pigment groups that contain both Hex-Fuco and Hex-kFuco (e.g., `HAPTO_6`, `HAPTO_7` and `HAPTO_8`), the values provided were attributed to Hex-Fuco.
 
-# Zapata et al. (2004,  2012)
+# Zapata et al. (2004,  2011, 2012)
 [Zapata et al. (2004)](http://www.int-res.com/abstracts/meps/v270/p83-102/) provide HPLC measurements for 37 species  of Haptophytes. The authors used HPLC methods of [Zapata et al. (2000)](http://www.int-res.com/abstracts/meps/v195/p29-45/) and [Garrido & Zapata (1997)](http://link.springer.com/10.1007/BF02466514). Data is provided as molar ratios. The Chl named "Chl _c_<sub>2</sub> _P. gyr_ type" and Chl _c_<sub>2</sub>-MGDG[14/14] were not imported.
+
+[Zapata et al. (2011)](http://doi.wiley.com/10.1111/j.1529-8817.2011.01055.x) provide HPLC measurements for 18 species  of the diatom genus _Pseudo-nitzschia_. The authors used a modified HPLC method from [Zapata et al. (2000)](http://www.int-res.com/abstracts/meps/v195/p29-45/) and data is provided as molar ratios. The authors only presented quantitative information for Chl _c_<sub>1</sub>, Chl _c_<sub>2</sub>, Chl _c_<sub>3</sub> and Fuco.
 
 [Zapata et al. (2012)](http://www.int-res.com/abstracts/meps/v465/p33-52/) provide HPLC measurements for 64 species  of dinoflagellates. The authors used a modified HPLC method from [Zapata et al. (2000)](http://www.int-res.com/abstracts/meps/v195/p29-45/), that has good separation in most pigments, in partiuclar in Chl _c_ forms. It has somewhat poorer resolution between Chl _b_ and DVChl _b_, however, DVChl _b_ is not known to occur in Dinoflagellates, and measurements can be attributed to Chl _b_. Data is provided as molar ratios.
 
