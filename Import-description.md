@@ -1,5 +1,8 @@
 This page documents in some detail the import of each source.
 
+# Latasa et al. (2004)
+[Latasa et al. (2004)](http://doi.wiley.com/10.1111/j.1529-8817.2004.03136.x). The HPLC method used in this study is a modification from [Zapata et al. (2000)](http://doi.org/10.3354/meps195029) and values were reported as mass ratios. Up to date species identification RCC strains were retrieved from the [Roscoff Culture Collection](http://www.roscoff-culture-collection.org) number.
+
 # Lauridsen et al. (2011)
 [Lauridsen et al. (2011)](http://doi.wiley.com/10.1111/j.1365-2427.2011.02588.x) provide HPLC measurements for 15 species of oligo-mesotrophic freshwater lakes. The HPLC system used is that of [van Heukelem and Thomas (2001)](http://linkinghub.elsevier.com/retrieve/pii/S0378434700006034) and data is provided as mass ratios.
 
@@ -12,7 +15,7 @@ For Clorophytes, the values of Chlide _b_ and Chl _b_ were summed for the Chl _b
 Numerical information from Table 4 is imported, with blanks interpreted as zeros. We note however that although no value of Chl _c_<sub>3</sub> is listed for _Pseudo-nitzschia pungens_, the study of [Zapata et al. (2011)](http://doi.wiley.com/10.1111/j.1529-8817.2011.01055.x) using several strains consistently found Chl _c_<sub>3</sub> for this species. Thefore is is classified as `DIATO_3`. Absences as per the pigment distribution table (aux directory) as added as zeros.
 
 # Lopes dos Santos et al. (2015)
-[Lopes dos Santos et al. (2015)](http://doi.wiley.com/10.1111/jpy.12376) provide HPLC measurements of 10 species of Chloropicophyceae (Prasinophyte Clade VII). The HPLC method used in this study is a modification from [Zapata et al. (2000)](http://doi.org/10.3354/meps195029) that separate Loro and _c_-Neo and values are provided as mass ratios. Chlide _b_ was summed to Chl _b_ for the database entry of Chl _b_. Chlide _a_ is provided as a separate value and is not clear if it was included in the Chl _a_ calculation, and those values are not summed during the import.
+[Lopes dos Santos et al. (2015)](http://doi.wiley.com/10.1111/jpy.12376) provide HPLC measurements of 10 species of Chloropicophyceae (Prasinophyte Clade VII). The HPLC method used in this study is a modification from [Zapata et al. (2000)](http://doi.org/10.3354/meps195029) that separate Loro and _c_-Neo and values are provided as mass ratios. Chlide _b_ was summed to Chl _b_ for the database entry of Chl _b_. Chlide _a_ is provided as a separate value and is not clear if it was included in the Chl _a_ calculation, and those values are not summed during the import. Species names were retrieved from the [Roscoff Culture Collection](http://www.roscoff-culture-collection.org) number.
 
 # Schlüter et al. (2000, 2004, 2006)
 
