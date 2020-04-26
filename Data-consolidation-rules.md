@@ -20,7 +20,7 @@ To make the database more specific, a small set of ecological metadata is potent
 The citation to the source of data. If unpublished, the format is "LastName, unpublished". The full references are provided in a separate file. For unpublished data, it includes the contact and research institute of the contributor. It is obligatory parameter. 
 
 ### Taxonomic Group
-Taxonomic group broadly associated with Class rank. For some groups this will be Division rank. Those groups form the primary taxonomic identity to define pigment groups (shown in parenthesis below). It is obligatory parameter. Accepted values are ([Jeffrey et al., 2011](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton)): 
+Taxonomic group broadly associated with Class rank. For some groups this will be Division rank. Those groups form the primary taxonomic identity to define pigment groups (shown in parenthesis below). The phylogenetic relations of Prasinophytes is still evolving and the former Class has been subdivided in 8 classes listed below. This additional taxonomic information may be relevant for reorganizing pigment groups and the taxonomic group of Prasinophyte species should be listed as `Prasinophytes_CX`, were X is the clade number and letter and appropriate. It is obligatory parameter. Accepted values are ([Jeffrey et al., 2011](https://www.cambridge.org/be/academic/subjects/earth-and-environmental-science/oceanography-and-marine-science/phytoplankton-pigments-characterization-chemotaxonomy-and-applications-oceanography?format=HB&utm_source=shortlink&utm_medium=shortlink&utm_campaign=phytoplankton)): 
 * Bolidophytes (BOLIDO-1);
 * Chlorarachniophytes (CHLORARACH_1);
 * Chlorophytes (CHLORO_1, CHLORO_2);
@@ -39,6 +39,14 @@ Taxonomic group broadly associated with Class rank. For some groups this will be
 * Phaeothamniophytes (PHAEOTHAM_1);
 * Pinguiophytes (PINGUIO_1);
 * Prasinophytes (PRASINO_1, PRASINO_2, PRASINO_3);
+  * Pyramimonadophyceae (Prasinophyte Clade I);
+  * Mamiellophyceae (Prasinophyte Clade II);
+  * Nephroselmidophyceae (Prasinophyte Clade III);
+  * Chlorodendrophyceae (Prasinophyte Clade IV);
+  * Pycnococcaceae (Prasinophyte Clade V);
+  * Palmophyllophyceae (Prasinophyte Clade VI);
+  * Chloropicophyceae (Prasinophyte Clade VII A and VII B);
+  * Picocystophyceae (Prasinophyte Clade VII C);
 * Prymnesiophytes (HAPTO_3, HAPTO_4, HAPTO_4, HAPTO_6, HAPTO_7, HAPTO_8);
 * Raphidophytes (RAPHIDO_1);
 * Rhodophyta (RHODO_1);
@@ -46,14 +54,11 @@ Taxonomic group broadly associated with Class rank. For some groups this will be
 * Trebouxiophytes (TREBOUXIO_1);
 * Xanthophytes (XANTHO_1);
 
-### Genus
-The Genus of the currently accepted species name. It is an optional field and if not validated will contain `NA`.
+### Reported name
+Species name reported in the source document. It is kept for verification against the original document.
 
 ### Current name
 The currently accepted species name. This is retrieved by searching the [WoRMS](http://www.marinespecies.org) database by the reported name of the species in the source document. It is possible to use the WoRMS API to query from command line. It is an optional field and if not validated will contain `NA`.
-
-### Reported name
-Species name reported in the source document. It is kept for verification against the original document.
 
 ### AphiaID and EOLID
 The codes associated with the species in [WoRMS](http://www.marinespecies.org) (AphiaID) and [EOL](https://eol.org) (EOLID).
