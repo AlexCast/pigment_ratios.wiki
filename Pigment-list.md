@@ -50,20 +50,21 @@ N. | Entry | Abbreviation | Pigment |
 37 | But_Fuco | But-Fuco | 19’-Butanoyloxyfucoxanthin
 38 | Hex_Fuco | Hex-Fuco | 19’-Hexanoyloxyfucoxanthin
 39 | Hex_kFuco| Hex-kFuco | 19’-Hexanoyloxy-4-ketofucoxanthin
-40 | Lut | Lut | Lutein
-41 | Micral | Micral | Micromonal
-42 | Myxo | Myxo | Myxol quinovoside (Myxoxanthophyll)
-43 | c_Neo | _c_-Neo | 9’-_cis_-Neoxanthin (Neoxanthin)
-44 | t_Neo | _t_-Neo | all-_trans_-Neoxanthin
-45 | Nosto | Nosto | Nostoxanthin
-46 | Oscil | Oscil | Oscillol diquinovoside (Oscillaxanthin)
-47 | Perid | Perid | Peridinin 
-48 | Perid_ol | Perid-ol | Peridinol
-49 | Pras | Pras | Prasinoxanthin
-50 | Siph | Siph | Siphonaxanthin
-51 | Siph_do | Siph-do | Siphonaxanthin dodecenoate (Siphonein)
-52 | Uri | Uri | Uriolide
-53 | Vauch | Vauch | Vaucheriaxanthin
-54 | Vauch_eo | Vauch-eo | Vaucheriaxanthin ethanoate octanoate
-55 | Viola | Viola | Violaxanthin
-56 | Zea | Zea | Zeaxanthin
+40 | Loro | Loro | Loraxanthin
+41 | Lut | Lut | Lutein
+42 | Micral | Micral | Micromonal
+43 | Myxo | Myxo | Myxol quinovoside (Myxoxanthophyll)
+44 | c_Neo | _c_-Neo | 9’-_cis_-Neoxanthin (Neoxanthin)
+45 | t_Neo | _t_-Neo | all-_trans_-Neoxanthin
+46 | Nosto | Nosto | Nostoxanthin
+47 | Oscil | Oscil | Oscillol diquinovoside (Oscillaxanthin)
+48 | Perid | Perid | Peridinin 
+49 | Perid_ol | Perid-ol | Peridinol
+50 | Pras | Pras | Prasinoxanthin
+51 | Siph | Siph | Siphonaxanthin
+52 | Siph_do | Siph-do | Siphonaxanthin dodecenoate (Siphonein)
+53 | Uri | Uri | Uriolide
+54 | Vauch | Vauch | Vaucheriaxanthin
+55 | Vauch_eo | Vauch-eo | Vaucheriaxanthin ethanoate octanoate
+56 | Viola | Viola | Violaxanthin
+57 | Zea | Zea | Zeaxanthin
