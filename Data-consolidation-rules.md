@@ -38,7 +38,7 @@ Taxonomic group broadly associated with Class rank. For some groups this will be
 * Pelagophytes (PELAGO_1);
 * Phaeothamniophytes (PHAEOTHAM_1);
 * Pinguiophytes (PINGUIO_1);
-* Prasinophytes (PRASINO_1, PRASINO_2, PRASINO_3);
+* Prasinophytes (PRASINO_1, PRASINO_2A, PRASINO_2B, PRASINO_3A, PRASINO_3B);
   * Pyramimonadophyceae (Prasinophyte Clade I);
   * Mamiellophyceae (Prasinophyte Clade II);
   * Nephroselmidophyceae (Prasinophyte Clade III);
