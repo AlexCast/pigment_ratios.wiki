@@ -1,7 +1,7 @@
 This page documents in some detail the import of each source.
 
 # Latasa et al. (2004)
-[Latasa et al. (2004)](http://doi.wiley.com/10.1111/j.1529-8817.2004.03136.x). The HPLC method used in this study is a modification from [Zapata et al. (2000)](http://doi.org/10.3354/meps195029) and values were reported as mass ratios. Up to date species identification RCC strains were retrieved from the [Roscoff Culture Collection](http://www.roscoff-culture-collection.org) number.
+[Latasa et al. (2004)](http://doi.wiley.com/10.1111/j.1529-8817.2004.03136.x) provide HPLC measurements for about 20 species of Prasinophytes. The HPLC method used in this study is a modification from [Zapata et al. (2000)](http://doi.org/10.3354/meps195029) and values were reported as mass ratios. Up to date species identification RCC strains were retrieved from the [Roscoff Culture Collection](http://www.roscoff-culture-collection.org) number.
 
 # Lauridsen et al. (2011)
 [Lauridsen et al. (2011)](http://doi.wiley.com/10.1111/j.1365-2427.2011.02588.x) provide HPLC measurements for 15 species of oligo-mesotrophic freshwater lakes. The HPLC system used is that of [van Heukelem and Thomas (2001)](http://linkinghub.elsevier.com/retrieve/pii/S0378434700006034) and data is provided as mass ratios.
