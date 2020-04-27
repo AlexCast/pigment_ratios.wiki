@@ -1,5 +1,8 @@
 This page documents in some detail the import of each source.
 
+# Dijkman et al. (2010)
+[Dijkman et al. (2010)](http://dx.doi.org/10.1016/j.seares.2009.10.002) provide HPLC measurements for 8 species of Cyanobacteria, bethinc or planktonic. The HPLC method used is similar to the one of [Wright et al. (1991)](http://doi.org/10.3354/meps077183), and data were provided as mass ratios.
+
 # Latasa et al. (2004)
 [Latasa et al. (2004)](http://doi.wiley.com/10.1111/j.1529-8817.2004.03136.x) provide HPLC measurements for about 20 species of Prasinophytes. The HPLC method used in this study is a modification from [Zapata et al. (2000)](http://doi.org/10.3354/meps195029) and values were reported as mass ratios. Up to date species identification RCC strains were retrieved from the [Roscoff Culture Collection](http://www.roscoff-culture-collection.org) number.
 
