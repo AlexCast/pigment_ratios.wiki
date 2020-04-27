@@ -96,9 +96,11 @@ Chlorophytes:
 * CHLORO_2: Presence of Pras and Siph;
 
 Prasinophytes:
-* PRASINO_1: Base type (absence of Pras and Siph);
-* PRASINO_2: Presence of Siph;
-* PRASINO_3: Presence of Pras;
+* PRASINO_1: Base type (absence of Pras, Siph, Loro);
+* PRASINO_2A: Presence of Loro;
+* PRASINO_2B: Presence of Siph;
+* PRASINO_3A: Presence of Pras;
+* PRASINO_3B: Presence of Pras, Micral and/or Uri;
 
 Diatoms:
 * DIATO_1: Presence of Chl _c_<sub>1</sub> and presence of Chl _c_<sub>2</sub>;
