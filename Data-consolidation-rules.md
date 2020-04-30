@@ -24,7 +24,7 @@ Taxonomic group broadly associated with Class rank. For some groups this will be
 * Bolidophytes (BOLIDO-1);
 * Chlorarachniophytes (CHLORARACH_1);
 * Chlorophytes (CHLORO_1, CHLORO_2);
-* Chrysophytes (CRYSO_1);
+* Chrysophytes (CHRYSO_1);
 * Cryptomonads (CRYPTO_1);
 * Cyanobacteria (CYANO_1, CYANO_2, CYANO_3, CYANO_4, CYANO_5)
 * Diatoms (DIATO_1, DIATO_2, DIATO_3);
