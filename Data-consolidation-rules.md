@@ -38,7 +38,7 @@ Taxonomic group broadly associated with Class rank. For some groups this will be
 * Pelagophytes (PELAGO_1);
 * Phaeothamniophytes (PHAEOTHAM_1);
 * Pinguiophytes (PINGUIO_1);
-* Prasinophytes (PRASINO_1, PRASINO_2A, PRASINO_2B, PRASINO_3A, PRASINO_3B);
+* Prasinophytes (PRASINO_1A, PRASINO_1B, PRASINO_2A, PRASINO_2B, PRASINO_3A, PRASINO_3B);
   * Pyramimonadophyceae (Prasinophyte Clade I);
   * Mamiellophyceae (Prasinophyte Clade II);
   * Nephroselmidophyceae (Prasinophyte Clade III);
@@ -96,7 +96,8 @@ Chlorophytes:
 * CHLORO_2: Presence of Pras and Siph;
 
 Prasinophytes:
-* PRASINO_1: Base type (absence of Pras, Siph, Loro);
+* PRASINO_1A: Base type (absence of Pras, Siph, Loro);
+* PRASINO_2B: Presence of Allo ([Lopes dos Santos et al., 2017](http://www.nature.com/articles/s41598-017-12412-5))
 * PRASINO_2A: Presence of Loro;
 * PRASINO_2B: Presence of Siph;
 * PRASINO_3A: Presence of Pras;
