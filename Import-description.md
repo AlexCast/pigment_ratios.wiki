@@ -1,5 +1,8 @@
 This page documents in some detail the import of each source.
 
+# Brotas & Plante-Cuny (2003)
+[Brotas & Plante-Cuny (2003)](https://linkinghub.elsevier.com/retrieve/pii/S1146609X03000134) provide HPLC measurements for 5 species of different groups taken from a bethinc source. The HPLC method used is the one of [Kraay et al. (1992)]( https://doi.org/10.1111/j.0022-3646.1992.00708.x) which is similar to [Wright et al. (1991)](http://doi.org/10.3354/meps077183), but resolves Chl _c_<sub>1</sub>, Chl _c_<sub>2</sub>, Chl _c_<sub>3</sub>. Data were provided as mass ratios.
+
 # Dijkman et al. (2010)
 [Dijkman et al. (2010)](http://dx.doi.org/10.1016/j.seares.2009.10.002) provide HPLC measurements for 8 species of Cyanobacteria, bethinc or planktonic. The HPLC method used is similar to the one of [Wright et al. (1991)](http://doi.org/10.3354/meps077183), and data were provided as mass ratios. Although the method does not separate between monovinyl and divinyl forms, "Chl _a_" attribution followed authors attribution to Chl _a_, since DVChl _a_ is only documented for _Prochlorococcus_.
 
