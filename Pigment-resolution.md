@@ -17,7 +17,8 @@ Not much information is available on the resolution of [Garrido & Zapata (1997)]
 
 The HPLC method of [Zapata et al. (2000)](http://doi.org/10.3354/meps195029) separate many forms of Chl _c_, which is particularly important for Haptophytes. The few unresolved pigments are:
 * Chl _b_, DVChl _b_ (= TChl _b_, but only co-occur in `CYANO_4`);
-* Micral, Diadchr (both pigments only occur in `PRASINO_3`).
+* Micral, Diadchr (both pigments only occur in `PRASINO_3`);
+* Loro, _cis_-Neo (both pigments can occur in some `CHLORO_1`, `CHLORO_2` and `PRASINO_1`).
 
 The method of [van Heukelem and Thomas (2001)](http://linkinghub.elsevier.com/retrieve/pii/S0378434700006034) does not separate the following pigments. Note, however, that Chl _c_<sub>1</sub> and Chlide _a_ can be separated with a dichromatic equation and that MgDVP is present in trace concentrations for most organisms, being abundant only in `PRASINO_3`. The list of co-eluted pigments is:
 * MgDVP, Chl _c_<sub>2</sub> (= Chl _c_<sub>2</sub>, except for `PRASINO_3`);
