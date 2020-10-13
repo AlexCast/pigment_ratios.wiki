@@ -24,4 +24,5 @@ The method of [van Heukelem and Thomas (2001)](http://linkinghub.elsevier.com/re
 * MgDVP, Chl _c_<sub>2</sub> (= Chl _c_<sub>2</sub>, except for `PRASINO_3`);
 * Chl _c_<sub>1</sub>, Chlide _a_;
 * Hex-kFuco, _c_-Neo (not known to co-occur in the same organism);
+* Pras, Microl (both pigments only co-occur in `PRASINO_3B`);
 * β,ε-Car, β,β-Car (= Car, but many algal groups present only one of the two).
